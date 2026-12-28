@@ -6,62 +6,78 @@
 <title>돌네스트 연습 페이지</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap">
 <style>
-:root{color-scheme:light;--ink:#3a1229;--berry:#a81f51;--glass:#ffffff6b;--edge:#ffffffd9;--head:"Jua","Malgun Gothic",sans-serif}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:122px}
-body{margin:0;background:#f3d3e4;color:var(--ink);font:17px/1.7 "Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
-/* 유리 뒤로 비치는 색 구슬 */
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:
-  radial-gradient(circle calc(clamp(260px,34vw,440px)*.2) at 35% 27%,#ffffffe6,#fff0) calc(100% + 90px) -70px/clamp(260px,34vw,440px) clamp(260px,34vw,440px) no-repeat,
-  radial-gradient(circle closest-side,#ff9dbd,#ec5f90 99%,#0000) calc(100% + 90px) -70px/clamp(260px,34vw,440px) clamp(260px,34vw,440px) no-repeat,
-  radial-gradient(circle calc(clamp(250px,31vw,400px)*.2) at 35% 27%,#ffffffe6,#fff0) -110px 56vh/clamp(250px,31vw,400px) clamp(250px,31vw,400px) no-repeat,
-  radial-gradient(circle closest-side,#a8f0d6,#4fc4a0 99%,#0000) -110px 56vh/clamp(250px,31vw,400px) clamp(250px,31vw,400px) no-repeat,
-  radial-gradient(circle calc(clamp(180px,25vw,320px)*.2) at 35% 27%,#ffffffe6,#fff0) calc(100% - 4vw) calc(100% + 60px)/clamp(180px,25vw,320px) clamp(180px,25vw,320px) no-repeat,
-  radial-gradient(circle closest-side,#cdb6ff,#8f6fdc 99%,#0000) calc(100% - 4vw) calc(100% + 60px)/clamp(180px,25vw,320px) clamp(180px,25vw,320px) no-repeat,
-  radial-gradient(circle calc(clamp(90px,12vw,150px)*.2) at 35% 27%,#ffffffe6,#fff0) 50% 21vh/clamp(90px,12vw,150px) clamp(90px,12vw,150px) no-repeat,
-  radial-gradient(circle closest-side,#ffe0a3,#f3b04a 99%,#0000) 50% 21vh/clamp(90px,12vw,150px) clamp(90px,12vw,150px) no-repeat,
-  linear-gradient(140deg,#ffd9e6,#e6d8ff 52%,#cdf3e6)}
+:root{color-scheme:light;--ink:#43182f;--berry:#b8275a;--pink:#fbd3de;--mint:#cfeee2;--lav:#e4d8f7;--butter:#ffe9b5;--pale:#f8eef3;--gap:14px;--r:30px;--head:"Jua","Malgun Gothic",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:14px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 "Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
 h1,h2,h3,p,ol,ul{margin:0;padding:0}
 ol,ul{list-style:none}
-h1,h2,h3,.logo{font-family:var(--head);font-weight:400;line-height:1.3;text-wrap:balance}
-a{color:var(--ink)}
+h1,h2,h3,.logo{font-family:var(--head);font-weight:400;line-height:1.25;text-wrap:balance}
+a{color:inherit}
 :focus-visible{outline:3px solid var(--berry);outline-offset:3px}
-header,.hero,.cards li,.features li,.steps,footer{background:linear-gradient(135deg,#ffffff9e,var(--glass) 45%,#ffffff57);border:1px solid var(--edge);box-shadow:inset 0 1px 0 #fff,0 18px 40px -20px #6b1f4a70;-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5)}
-header,section,footer{width:min(1040px,100% - 32px);margin-inline:auto}
-header{position:sticky;top:14px;z-index:5;margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:10px 14px 10px 26px;border-radius:99px}
-.logo{font-size:25px}
-nav{display:flex;gap:4px}
-nav a{padding:8px 16px;border-radius:99px;text-decoration:none;transition:background .2s}
-nav a:hover{background:#ffffffb8}
-section{margin-top:72px}
-.hero{margin-top:44px;border-radius:40px;padding:clamp(44px,9vw,104px) clamp(26px,7vw,80px)}
-h1{font-size:clamp(40px,7.4vw,78px);line-height:1.14;max-width:8.6em}
-.hero p{font-size:19px;max-width:25em;margin-top:20px}
-.btn{display:inline-block;margin-top:32px;padding:15px 28px;border-radius:99px;background:var(--berry);color:#fff;font:400 18px/1.2 var(--head);text-decoration:none;box-shadow:inset 0 1px 0 #ffffff80,0 12px 24px -12px #a81f51;transition:background .2s}
-.btn:hover{background:#86143d}
-h2{font-size:clamp(28px,4vw,38px);margin-bottom:22px}
-h3{font-size:22px;margin-bottom:6px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.cards li{border-radius:28px;padding:96px 26px 28px;transition:transform .3s}
-.cards li:hover{transform:translateY(-6px)}
-.features{display:flex;flex-wrap:wrap;gap:12px}
-.features li{border-radius:99px;padding:13px 26px;font:400 20px/1.3 var(--head)}
-.steps{border-radius:32px;padding:10px clamp(20px,4vw,40px);counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:52px 11em 1fr;align-items:center;gap:4px 18px;padding:20px 0;border-bottom:1px solid #ffffffd9}
-.steps li:last-child{border:0}
-.steps li::before{content:counter(s);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:400 20px/1 var(--head);color:var(--berry);background:#ffffffb3;border:1px solid #fff}
-.steps h3{margin:0}
-footer{margin-block:72px 28px;border-radius:26px;padding:20px 28px;font-size:16px}
-@media(max-width:720px){
-  header{border-radius:28px;padding:12px 14px 10px 20px}
-  nav{margin-left:-12px}nav a{padding:6px 12px}
-  html{scroll-padding-top:146px}
-  section{margin-top:56px}.hero{margin-top:28px;border-radius:32px}
-  .cards{grid-template-columns:1fr}.cards li{padding:28px 24px}
-  .steps li{grid-template-columns:52px 1fr}.steps li::before{grid-row:span 2}
+header,main,footer{width:min(1240px,100% - 28px);margin-inline:auto}
+
+/* 모든 칸의 간격을 하나로 맞춘 도시락 틀 */
+header,main,section:not(.hero),.cards,.features,.steps{display:grid;gap:var(--gap)}
+.cards,.features,.steps{display:contents}
+h2,.hero,.logo,nav a,.cards li,.features li,.steps li,footer{border-radius:var(--r)}
+
+header{grid-template-columns:1fr auto;margin-block:var(--gap)}
+.logo{background:var(--ink);color:#fff;font-size:27px;padding:15px 28px}
+nav{display:flex;gap:var(--gap)}
+nav a{display:grid;place-items:center;background:var(--pale);padding:12px 26px;text-decoration:none;transition:background .2s}
+nav a:hover{background:var(--pink)}
+
+main{grid-template-columns:repeat(12,1fr)}
+.hero{grid-column:span 7;min-height:640px;padding:44px 46px;background:var(--pink) url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 290%22%3E%3Cg transform=%22translate(112 104) scale(1.05)%22%3E%3Cpath d=%22M-43 6C-52-56 52-56 43 6C48 40 50 70 44 96H-44C-50 70-48 40-43 6Z%22 fill=%22%2333202c%22/%3E%3Cpath d=%22M-38 4C-38-36 38-36 38 4C38 26 20 43 0 44C-20 43-38 26-38 4Z%22 fill=%22%23ffe9e0%22/%3E%3Cg fill=%22%23fff%22%3E%3Cellipse cx=%22-17%22 cy=%2211%22 rx=%229%22 ry=%2210%22/%3E%3Cellipse cx=%2217%22 cy=%2211%22 rx=%229%22 ry=%2210%22/%3E%3C/g%3E%3Cg fill=%22%236b4a34%22%3E%3Cellipse cx=%22-17%22 cy=%2212%22 rx=%227%22 ry=%228%22/%3E%3Cellipse cx=%2217%22 cy=%2212%22 rx=%227%22 ry=%228%22/%3E%3C/g%3E%3Cg fill=%22%232c1020%22%3E%3Ccircle cx=%22-17%22 cy=%2212%22 r=%223.6%22/%3E%3Ccircle cx=%2217%22 cy=%2212%22 r=%223.6%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%22-14%22 cy=%228%22 r=%222.4%22/%3E%3Ccircle cx=%2220%22 cy=%228%22 r=%222.4%22/%3E%3C/g%3E%3Cpath d=%22M-27 9C-24-1-10-1-7 9M7 9C10-1 24-1 27 9%22 stroke=%22%2343182f%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cg fill=%22%23f28fae%22 opacity=%22.55%22%3E%3Cellipse cx=%22-26%22 cy=%2225%22 rx=%228%22 ry=%224.6%22/%3E%3Cellipse cx=%2226%22 cy=%2225%22 rx=%228%22 ry=%224.6%22/%3E%3C/g%3E%3Cpath d=%22M-5 30C0 28 0 28 5 30C3 35-3 35-5 30Z%22 fill=%22%23cf4a70%22/%3E%3Cpath d=%22M-39 12C-47-46 47-46 39 12C39-2 31-14 17-21C4-7-16-2-31-6C-36-1-38 4-39 12Z%22 fill=%22%2333202c%22/%3E%3C/g%3E%3Cg transform=%22translate(288 104) scale(1.05)%22%3E%3Cpath d=%22M-43 6C-52-56 52-56 43 6C48 40 50 70 44 96H-44C-50 70-48 40-43 6Z%22 fill=%22%23c8703c%22/%3E%3Cpath d=%22M-38 4C-38-36 38-36 38 4C38 26 20 43 0 44C-20 43-38 26-38 4Z%22 fill=%22%23ffe9e0%22/%3E%3Cg fill=%22%23fff%22%3E%3Cellipse cx=%22-17%22 cy=%2211%22 rx=%229%22 ry=%2210%22/%3E%3Cellipse cx=%2217%22 cy=%2211%22 rx=%229%22 ry=%2210%22/%3E%3C/g%3E%3Cg fill=%22%236e7f22%22%3E%3Cellipse cx=%22-17%22 cy=%2212%22 rx=%227%22 ry=%228%22/%3E%3Cellipse cx=%2217%22 cy=%2212%22 rx=%227%22 ry=%228%22/%3E%3C/g%3E%3Cg fill=%22%232c1020%22%3E%3Ccircle cx=%22-17%22 cy=%2212%22 r=%223.6%22/%3E%3Ccircle cx=%2217%22 cy=%2212%22 r=%223.6%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%22-14%22 cy=%228%22 r=%222.4%22/%3E%3Ccircle cx=%2220%22 cy=%228%22 r=%222.4%22/%3E%3C/g%3E%3Cpath d=%22M-27 9C-24-1-10-1-7 9M7 9C10-1 24-1 27 9%22 stroke=%22%2343182f%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cg fill=%22%23f28fae%22 opacity=%22.55%22%3E%3Cellipse cx=%22-26%22 cy=%2225%22 rx=%228%22 ry=%224.6%22/%3E%3Cellipse cx=%2226%22 cy=%2225%22 rx=%228%22 ry=%224.6%22/%3E%3C/g%3E%3Cpath d=%22M-5 30C0 28 0 28 5 30C3 35-3 35-5 30Z%22 fill=%22%23cf4a70%22/%3E%3Cpath d=%22M-39 12C-47-46 47-46 39 12C39-2 31-14 17-21C4-7-16-2-31-6C-36-1-38 4-39 12Z%22 fill=%22%23c8703c%22/%3E%3C/g%3E%3Cg transform=%22translate(200 84) scale(1.3)%22%3E%3Cpath d=%22M-43 6C-52-56 52-56 43 6C48 40 50 70 44 96H-44C-50 70-48 40-43 6Z%22 fill=%22%23efd9a8%22/%3E%3Cpath d=%22M-38 4C-38-36 38-36 38 4C38 26 20 43 0 44C-20 43-38 26-38 4Z%22 fill=%22%23ffe9e0%22/%3E%3Cg fill=%22%23fff%22%3E%3Cellipse cx=%22-17%22 cy=%2211%22 rx=%229%22 ry=%2210%22/%3E%3Cellipse cx=%2217%22 cy=%2211%22 rx=%229%22 ry=%2210%22/%3E%3C/g%3E%3Cg fill=%22%233f9a80%22%3E%3Cellipse cx=%22-17%22 cy=%2212%22 rx=%227%22 ry=%228%22/%3E%3Cellipse cx=%2217%22 cy=%2212%22 rx=%227%22 ry=%228%22/%3E%3C/g%3E%3Cg fill=%22%232c1020%22%3E%3Ccircle cx=%22-17%22 cy=%2212%22 r=%223.6%22/%3E%3Ccircle cx=%2217%22 cy=%2212%22 r=%223.6%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%22-14%22 cy=%228%22 r=%222.4%22/%3E%3Ccircle cx=%2220%22 cy=%228%22 r=%222.4%22/%3E%3C/g%3E%3Cpath d=%22M-27 9C-24-1-10-1-7 9M7 9C10-1 24-1 27 9%22 stroke=%22%2343182f%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cg fill=%22%23f28fae%22 opacity=%22.55%22%3E%3Cellipse cx=%22-26%22 cy=%2225%22 rx=%228%22 ry=%224.6%22/%3E%3Cellipse cx=%2226%22 cy=%2225%22 rx=%228%22 ry=%224.6%22/%3E%3C/g%3E%3Cpath d=%22M-5 30C0 28 0 28 5 30C3 35-3 35-5 30Z%22 fill=%22%23cf4a70%22/%3E%3Cpath d=%22M-39 12C-47-46 47-46 39 12C39-2 31-14 17-21C4-7-16-2-31-6C-36-1-38 4-39 12Z%22 fill=%22%23efd9a8%22/%3E%3C/g%3E%3Cg transform=%22translate(166 34) scale(0.95)%22%3E%3Cpath d=%22M0 0C-8-12-22-13-24-7C-26 0-24 8-20 10C-14 12-6 6 0 0C6 6 14 12 20 10C24 8 26 0 24-7C22-13 8-12 0 0Z%22 fill=%22%23b8275a%22/%3E%3Cpath d=%22M-2 2L-12 24L-4 21L1 6L5 21L13 23L3 2Z%22 fill=%22%23b8275a%22/%3E%3Ccircle r=%225.5%22 fill=%22%23fff%22/%3E%3C/g%3E%3Cpath d=%22M6 176C50 200 350 200 394 176C390 250 300 290 200 290C100 290 10 250 6 176Z%22 fill=%22%23d9537f%22/%3E%3Cpath d=%22M10 178Q200 220 390 178%22 stroke=%22%23fff%22 stroke-width=%2210%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M21 190Q200 231 379 190%22 stroke=%22%23b79be0%22 stroke-width=%2210%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M32 203Q200 243 368 203%22 stroke=%22%23b8275a%22 stroke-width=%2210%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M43 217Q200 256 357 217%22 stroke=%22%238fcfb8%22 stroke-width=%2210%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M54 231Q200 269 346 231%22 stroke=%22%23fff%22 stroke-width=%2210%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M65 246Q200 283 335 246%22 stroke=%22%23f3a6bd%22 stroke-width=%2210%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cg transform=%22translate(200 226) scale(1.5)%22%3E%3Cpath d=%22M0 0C-8-12-22-13-24-7C-26 0-24 8-20 10C-14 12-6 6 0 0C6 6 14 12 20 10C24 8 26 0 24-7C22-13 8-12 0 0Z%22 fill=%22%23fff%22/%3E%3Cpath d=%22M-2 2L-12 24L-4 21L1 6L5 21L13 23L3 2Z%22 fill=%22%23fff%22/%3E%3Ccircle r=%225.5%22 fill=%22%23b8275a%22/%3E%3C/g%3E%3C/svg%3E") 50% calc(100% + 26px)/min(82%,520px) no-repeat}
+h1{font-size:clamp(40px,5.2vw,68px);line-height:1.12}
+.hero p{font-size:19px;max-width:24em;margin-top:16px}
+.btn{display:inline-block;margin-top:22px;background:var(--berry);color:#fff;border-radius:99px;padding:14px 26px;font:400 18px/1.2 var(--head);text-decoration:none;transition:background .2s}
+.btn:hover{background:#8f1845}
+h2{font-size:29px;padding:24px 28px}
+h3{font-size:23px;margin-bottom:6px}
+
+#works{grid-column:span 5;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr 1.25fr}
+#works h2{grid-column:1/-1;background:var(--berry);color:#fff}
+.cards li{padding:28px;display:flex;flex-direction:column;justify-content:flex-end}
+.cards li:nth-child(1){grid-column:1/-1;padding-right:46%;justify-content:center;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22%3E%3Ccircle cx=%2252%22 cy=%2252%22 r=%2238%22 fill=%22%23fff%22 stroke=%22%231f6b54%22 stroke-width=%229%22/%3E%3Cpath d=%22M80 80L108 108%22 stroke=%22%231f6b54%22 stroke-width=%2213%22 stroke-linecap=%22round%22/%3E%3Cg transform=%22translate(52 50) scale(0.56)%22%3E%3Cpath d=%22M-43 6C-52-56 52-56 43 6C48 40 50 70 44 96H-44C-50 70-48 40-43 6Z%22 fill=%22%23c8703c%22/%3E%3Cpath d=%22M-38 4C-38-36 38-36 38 4C38 26 20 43 0 44C-20 43-38 26-38 4Z%22 fill=%22%23ffe9e0%22/%3E%3Cg fill=%22%23fff%22%3E%3Cellipse cx=%22-17%22 cy=%2211%22 rx=%229%22 ry=%2210%22/%3E%3Cellipse cx=%2217%22 cy=%2211%22 rx=%229%22 ry=%2210%22/%3E%3C/g%3E%3Cg fill=%22%236e7f22%22%3E%3Cellipse cx=%22-17%22 cy=%2212%22 rx=%227%22 ry=%228%22/%3E%3Cellipse cx=%2217%22 cy=%2212%22 rx=%227%22 ry=%228%22/%3E%3C/g%3E%3Cg fill=%22%232c1020%22%3E%3Ccircle cx=%22-17%22 cy=%2212%22 r=%223.6%22/%3E%3Ccircle cx=%2217%22 cy=%2212%22 r=%223.6%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%22-14%22 cy=%228%22 r=%222.4%22/%3E%3Ccircle cx=%2220%22 cy=%228%22 r=%222.4%22/%3E%3C/g%3E%3Cpath d=%22M-27 9C-24-1-10-1-7 9M7 9C10-1 24-1 27 9%22 stroke=%22%2343182f%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cg fill=%22%23f28fae%22 opacity=%22.55%22%3E%3Cellipse cx=%22-26%22 cy=%2225%22 rx=%228%22 ry=%224.6%22/%3E%3Cellipse cx=%2226%22 cy=%2225%22 rx=%228%22 ry=%224.6%22/%3E%3C/g%3E%3Cpath d=%22M-5 30C0 28 0 28 5 30C3 35-3 35-5 30Z%22 fill=%22%23cf4a70%22/%3E%3Cpath d=%22M-39 12C-47-46 47-46 39 12C39-2 31-14 17-21C4-7-16-2-31-6C-36-1-38 4-39 12Z%22 fill=%22%23c8703c%22/%3E%3C/g%3E%3C/svg%3E") calc(100% - 26px) 50%/150px no-repeat}
+.cards li:nth-child(2){background:var(--lav) url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 130 100%22%3E%3Cg transform=%22rotate(-6 65 50)%22%3E%3Crect x=%2214%22 y=%2212%22 width=%22102%22 height=%2274%22 rx=%2210%22 fill=%22%23fff%22/%3E%3Crect x=%2220%22 y=%2218%22 width=%2290%22 height=%2262%22 rx=%226%22 fill=%22none%22 stroke=%22%23b79be0%22 stroke-width=%222%22 stroke-dasharray=%224 4%22/%3E%3Cpath d=%22M62 34H98M62 46H90%22 stroke=%22%23d9cbef%22 stroke-width=%226%22 stroke-linecap=%22round%22/%3E%3Cg transform=%22translate(41 44) scale(0.36)%22%3E%3Cpath d=%22M-43 6C-52-56 52-56 43 6C48 40 50 70 44 96H-44C-50 70-48 40-43 6Z%22 fill=%22%2333202c%22/%3E%3Cpath d=%22M-38 4C-38-36 38-36 38 4C38 26 20 43 0 44C-20 43-38 26-38 4Z%22 fill=%22%23ffe9e0%22/%3E%3Cg fill=%22%23fff%22%3E%3Cellipse cx=%22-17%22 cy=%2211%22 rx=%229%22 ry=%2210%22/%3E%3Cellipse cx=%2217%22 cy=%2211%22 rx=%229%22 ry=%2210%22/%3E%3C/g%3E%3Cg fill=%22%236b4a34%22%3E%3Cellipse cx=%22-17%22 cy=%2212%22 rx=%227%22 ry=%228%22/%3E%3Cellipse cx=%2217%22 cy=%2212%22 rx=%227%22 ry=%228%22/%3E%3C/g%3E%3Cg fill=%22%232c1020%22%3E%3Ccircle cx=%22-17%22 cy=%2212%22 r=%223.6%22/%3E%3Ccircle cx=%2217%22 cy=%2212%22 r=%223.6%22/%3E%3C/g%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%22-14%22 cy=%228%22 r=%222.4%22/%3E%3Ccircle cx=%2220%22 cy=%228%22 r=%222.4%22/%3E%3C/g%3E%3Cpath d=%22M-27 9C-24-1-10-1-7 9M7 9C10-1 24-1 27 9%22 stroke=%22%2343182f%22 stroke-width=%222.6%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3Cg fill=%22%23f28fae%22 opacity=%22.55%22%3E%3Cellipse cx=%22-26%22 cy=%2225%22 rx=%228%22 ry=%224.6%22/%3E%3Cellipse cx=%2226%22 cy=%2225%22 rx=%228%22 ry=%224.6%22/%3E%3C/g%3E%3Cpath d=%22M-5 30C0 28 0 28 5 30C3 35-3 35-5 30Z%22 fill=%22%23cf4a70%22/%3E%3Cpath d=%22M-39 12C-47-46 47-46 39 12C39-2 31-14 17-21C4-7-16-2-31-6C-36-1-38 4-39 12Z%22 fill=%22%2333202c%22/%3E%3C/g%3E%3Ccircle cx=%2292%22 cy=%2266%22 r=%2215%22 fill=%22%23fff%22 stroke=%22%23b8275a%22 stroke-width=%224%22/%3E%3Cpath d=%22M85 66L90 71L99 60%22 stroke=%22%23b8275a%22 stroke-width=%224%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/g%3E%3C/svg%3E") 50% 18px/150px no-repeat;padding-top:140px}
+.cards li:nth-child(3){background:var(--butter) url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 130 100%22%3E%3Cpath d=%22M20 14C48 4 78 6 88 22%22 stroke=%22%2394620c%22 stroke-width=%223%22 fill=%22none%22/%3E%3Cg transform=%22rotate(10 70 56)%22%3E%3Cpath d=%22M34 40L52 20H116C120 20 122 22 122 26V86C122 90 120 92 116 92H52L34 72Z%22 fill=%22%23fff%22/%3E%3Ccircle cx=%2250%22 cy=%2256%22 r=%225%22 fill=%22%23e3a92f%22/%3E%3Cg transform=%22translate(86 50) scale(1)%22%3E%3Cpath d=%22M0 0C-8-12-22-13-24-7C-26 0-24 8-20 10C-14 12-6 6 0 0C6 6 14 12 20 10C24 8 26 0 24-7C22-13 8-12 0 0Z%22 fill=%22%23b8275a%22/%3E%3Cpath d=%22M-2 2L-12 24L-4 21L1 6L5 21L13 23L3 2Z%22 fill=%22%23b8275a%22/%3E%3Ccircle r=%225.5%22 fill=%22%23fbd3de%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 50% 18px/150px no-repeat;padding-top:140px}
+
+#features{grid-column:span 4;grid-template-columns:1fr 1fr;grid-template-rows:auto repeat(3,1fr)}
+#features h2{grid-column:1/-1;background:var(--lav)}
+.features li{display:grid;place-items:center;text-align:center;background:var(--pale);font:400 20px/1.3 var(--head);padding:20px 10px}
+.features li:nth-child(4n+1){background:var(--pink)}
+.features li:nth-child(4n){background:var(--mint)}
+
+#trade{grid-column:span 8;grid-template-columns:repeat(3,1fr);counter-reset:s}
+#trade h2{background:var(--ink);color:#fff;font-size:33px;padding:28px;display:flex;align-items:end}
+.steps li{counter-increment:s;padding:24px 26px 26px;background:var(--pale);display:flex;flex-direction:column}
+.steps li::before{content:counter(s);font:400 62px/1 var(--head);color:var(--berry);margin-bottom:auto;padding-bottom:26px}
+.steps li:nth-child(2){background:var(--butter)}
+.steps li:nth-child(3){background:var(--mint)}
+.steps li:nth-child(5){background:var(--pink)}
+
+footer{margin-block:var(--gap);background:var(--pale);padding:20px 28px;font-size:16px}
+
+@media(max-width:1020px){
+  .hero,#works,#features,#trade{grid-column:1/-1}
+  .hero{min-height:660px}
+  #features{grid-template-columns:repeat(3,1fr);grid-template-rows:auto}
+  .features li{padding-block:30px}
 }
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){header,.hero,.cards li,.features li,.steps,footer{background:#fffffff0}}
-@media(prefers-reduced-transparency:reduce){header,.hero,.cards li,.features li,.steps,footer{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media(max-width:640px){
+  :root{--gap:10px;--r:24px}
+  header{grid-template-columns:1fr}nav a{flex:1;padding:12px 6px}
+  .hero{min-height:0;padding:30px 26px calc(66vw + 14px);background-size:88%;background-position:50% calc(100% + 14px)}
+  #works{grid-template-columns:1fr;grid-template-rows:none}
+  .cards li:nth-child(1){padding:28px 44% 28px 26px;background-size:112px;background-position:calc(100% - 18px) 50%}
+  .cards li:nth-child(n+2){padding:26px 44% 26px 26px;background-size:128px;background-position:calc(100% - 12px) 50%}
+  #features{grid-template-columns:1fr 1fr}.features li{padding-block:24px}
+  #trade{grid-template-columns:1fr}
+  .steps li{display:grid;grid-template-columns:54px 1fr;padding:22px 24px}
+  .steps li::before{grid-row:span 2;font-size:48px;padding:0;margin:0}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
